@@ -1,0 +1,217 @@
+.hero {
+    padding-top: 140px;
+    padding-bottom: 80px;
+    overflow: hidden;
+    position: relative;
+    background: radial-gradient(circle at top right, rgba(59, 130, 246, 0.05) 0%, transparent 40%);
+}
+
+.container {
+    display: grid;
+    grid-template-columns: 1fr;
+    gap: var(--spacing-xl);
+    align-items: center;
+}
+
+@media (min-width: 1024px) {
+    .container {
+        grid-template-columns: 1fr 1fr;
+    }
+}
+
+.content {
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    gap: var(--spacing-lg);
+    animation: fadeIn 0.8s ease-out;
+}
+
+@keyframes fadeIn {
+    from {
+        opacity: 0;
+        transform: translateY(20px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateY(0);
+    }
+}
+
+.badge {
+    display: inline-flex;
+    align-items: center;
+    gap: var(--spacing-sm);
+    padding: 6px 16px;
+    background-color: white;
+    border: 1px solid #e2e8f0;
+    border-radius: var(--radius-full);
+    font-size: var(--text-xs);
+    font-weight: 600;
+    color: #64748b;
+    box-shadow: 0 4px 6px -1px rgb(0 0 0 / 0.05);
+}
+
+.badgeNew {
+    background: linear-gradient(135deg, #3b82f6 0%, #2563eb 100%);
+    color: white;
+    padding: 2px 8px;
+    border-radius: var(--radius-full);
+    font-size: 10px;
+    text-transform: uppercase;
+    font-weight: 800;
+}
+
+.title {
+    font-size: 48pt;
+    font-weight: 900;
+    color: #0f172a;
+    line-height: 1.05;
+    letter-spacing: -0.04em;
+}
+
+.highlight {
+    background: linear-gradient(135deg, #3b82f6 0%, #10b981 100%);
+    -webkit-background-clip: text;
+    background-clip: text;
+    -webkit-text-fill-color: transparent;
+    position: relative;
+    display: inline-block;
+}
+
+.subtitle {
+    font-size: 18px;
+    color: #64748b;
+    max-width: 500px;
+    line-height: 1.6;
+}
+
+.ctaGroup {
+    display: flex;
+    flex-direction: column;
+    gap: var(--spacing-sm);
+}
+
+.ctaButton {
+    min-width: 200px;
+    height: 56px;
+    font-size: 18px;
+    font-weight: 700;
+    background: #0f172a;
+    color: white;
+    border-radius: 12px;
+    transition: all 0.3s;
+    box-shadow: 0 10px 15px -3px rgba(15, 23, 42, 0.3);
+}
+
+.ctaButton:hover {
+    transform: translateY(-2px);
+    box-shadow: 0 20px 25px -5px rgba(15, 23, 42, 0.4);
+    background: #1e293b;
+}
+
+.note {
+    font-size: 12px;
+    color: #94a3b8;
+    text-align: center;
+}
+
+.trust {
+    margin-top: 20px;
+    padding-top: 24px;
+    border-top: 1px solid #f1f5f9;
+    width: 100%;
+}
+
+.trust p {
+    font-size: 12px;
+    color: #94a3b8;
+    margin-bottom: 16px;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+    font-weight: 600;
+}
+
+.logos {
+    display: flex;
+    gap: 32px;
+    font-weight: 800;
+    color: #cbd5e1;
+    font-size: 16px;
+}
+
+/* Visual / Hero Image */
+.visual {
+    position: relative;
+    display: flex;
+    justify-content: center;
+    animation: imageFadeIn 1.2s ease-out;
+}
+
+@keyframes imageFadeIn {
+    from {
+        opacity: 0;
+        transform: translateX(40px);
+    }
+
+    to {
+        opacity: 1;
+        transform: translateX(0);
+    }
+}
+
+.heroImage {
+    width: 100%;
+    max-width: 600px;
+    height: auto;
+    border-radius: 24px;
+    box-shadow: 0 25px 50px -12px rgba(0, 0, 0, 0.15);
+    z-index: 2;
+}
+
+.decoration1 {
+    position: absolute;
+    top: -40px;
+    right: -40px;
+    width: 200px;
+    height: 200px;
+    background: radial-gradient(circle, rgba(59, 130, 246, 0.15) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.decoration2 {
+    position: absolute;
+    bottom: -60px;
+    left: -60px;
+    width: 300px;
+    height: 300px;
+    background: radial-gradient(circle, rgba(16, 185, 129, 0.1) 0%, transparent 70%);
+    border-radius: 50%;
+    z-index: 1;
+}
+
+.decoration3 {
+    position: absolute;
+    top: 20%;
+    left: -20px;
+    width: 12px;
+    height: 12px;
+    background: #fbbf24;
+    border-radius: 50%;
+    box-shadow: 0 0 20px #fbbf24;
+    animation: float 4s infinite ease-in-out;
+}
+
+@keyframes float {
+
+    0%,
+    100% {
+        transform: translateY(0);
+    }
+
+    50% {
+        transform: translateY(-20px);
+    }
+}

@@ -1,0 +1,190 @@
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    display: flex;
+    background: white;
+    font-family: 'Outfit', sans-serif;
+    color: #1e293b;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Sidebar with Color Splash base */
+.sidebar {
+    width: 35%;
+    background: #f8fafc;
+    padding: 2cm 0.8cm;
+    display: flex;
+    flex-direction: column;
+    gap: 30px;
+    border-right: 1px solid #f1f5f9;
+    z-index: 2;
+}
+
+.main {
+    flex: 1;
+    padding: 2cm 1.2cm;
+    z-index: 2;
+    background: rgba(255, 255, 255, 0.8);
+}
+
+/* Organic Background Decoration (The "Splash") */
+.headerDecoration {
+    position: absolute;
+    top: -100px;
+    right: -100px;
+    width: 500px;
+    height: 500px;
+    background: linear-gradient(135deg, rgba(255, 107, 129, 0.3) 0%, rgba(255, 159, 67, 0.2) 100%);
+    border-radius: 43% 57% 70% 30% / 30% 45% 55% 70%;
+    z-index: 1;
+    filter: blur(40px);
+}
+
+.page::after {
+    content: '';
+    position: absolute;
+    bottom: -150px;
+    left: 20%;
+    width: 400px;
+    height: 400px;
+    background: linear-gradient(135deg, rgba(84, 160, 255, 0.2) 0%, rgba(0, 210, 211, 0.2) 100%);
+    border-radius: 64% 36% 23% 77% / 55% 30% 70% 45%;
+    z-index: 1;
+    filter: blur(40px);
+}
+
+/* Header Styles */
+.header {
+    margin-bottom: 40px;
+}
+
+.name {
+    font-size: 36pt;
+    font-weight: 900;
+    line-height: 1;
+    color: #0f172a;
+    margin-bottom: 10px;
+    text-transform: uppercase;
+    letter-spacing: -2px;
+}
+
+.title {
+    font-size: 14pt;
+    font-weight: 600;
+    color: #ff6b81;
+}
+
+/* Contact in Sidebar */
+.contact {
+    display: none;
+    /* Handled differently for creative */
+}
+
+/* Section Styles */
+.sectionTitle {
+    font-size: 11pt;
+    font-weight: 800;
+    text-transform: uppercase;
+    color: #0f172a;
+    border-bottom: 4px solid #ff6b81;
+    display: inline-block;
+    padding-bottom: 2px;
+    margin-bottom: 20px;
+    letter-spacing: 1px;
+}
+
+.item {
+    margin-bottom: 25px;
+}
+
+.itemHeader {
+    display: flex;
+    justify-content: space-between;
+    font-weight: 700;
+}
+
+.itemPosition {
+    color: #0f172a;
+}
+
+.itemDuration {
+    color: #64748b;
+    font-size: 0.9em;
+}
+
+.itemSubHeader {
+    color: #ff6b81;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.itemText,
+.text {
+    font-size: 9.5pt;
+    line-height: 1.5;
+    color: #475569;
+}
+
+/* Skills */
+.skillsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+}
+
+.skillBadge {
+    background: #0f172a;
+    color: white;
+    padding: 6px 14px;
+    border-radius: 8px;
+    font-size: 8.5pt;
+    font-weight: 600;
+}
+
+.toolBadge {
+    background: transparent;
+    color: #ff6b81;
+    border: 1px solid #ff6b81;
+    padding: 4px 12px;
+    border-radius: 8px;
+    font-size: 8.5pt;
+    font-weight: 600;
+}
+
+.languageItem {
+    font-size: 9.5pt;
+    margin-bottom: 6px;
+    padding-left: 10px;
+    border-left: 2px solid #ff6b81;
+}
+
+.referenceItem {
+    padding: 12px;
+    background: #f8fafc;
+    border: 1px dashed #cbd5e1;
+    border-radius: 4px;
+}
+
+.refName {
+    font-size: 10pt;
+    font-weight: 800;
+    color: #0f172a;
+}
+
+.refContact {
+    font-size: 9pt;
+    color: #ff6b81;
+}
+
+.watermark {
+    position: absolute;
+    bottom: 40px;
+    right: 40px;
+    font-size: 24pt;
+    font-weight: 950;
+    color: rgba(255, 107, 129, 0.1);
+    text-transform: uppercase;
+    letter-spacing: 5px;
+    z-index: 10;
+}

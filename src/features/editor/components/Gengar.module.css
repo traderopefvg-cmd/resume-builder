@@ -1,0 +1,119 @@
+.page {
+    display: grid;
+    grid-template-columns: 320px 1fr;
+    min-height: 100%;
+    position: relative;
+    font-family: 'Outfit', sans-serif;
+}
+
+.sidebar {
+    display: flex;
+    flex-direction: column;
+}
+
+.header {
+    background: var(--primary-color, #2563eb);
+    color: white;
+    padding: 2.5rem 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 1.5rem;
+}
+
+.sidebarContent {
+    flex: 1;
+    background: rgba(var(--primary-rgb, 37, 99, 235), 0.1);
+    padding: 2rem;
+}
+
+.main {
+    padding: 2rem 2.5rem;
+    background: white;
+}
+
+.name {
+    font-size: 2.25rem;
+    font-weight: 800;
+    line-height: 1.1;
+}
+
+.title {
+    font-size: 1.125rem;
+    opacity: 0.9;
+    font-weight: 500;
+}
+
+.contact {
+    display: flex;
+    flex-direction: column;
+    gap: 0.75rem;
+    font-size: 0.875rem;
+}
+
+.contactItem {
+    display: flex;
+    align-items: center;
+    gap: 0.75rem;
+}
+
+.sectionTitle {
+    font-size: 0.875rem;
+    font-weight: 800;
+    text-transform: uppercase;
+    letter-spacing: 0.1em;
+    color: #1e293b;
+    margin-bottom: 1.25rem;
+    padding-bottom: 0.5rem;
+    border-bottom: 2px solid var(--primary-color, #2563eb);
+}
+
+.summarySection {
+    background: rgba(var(--primary-rgb, 37, 99, 235), 0.05);
+    margin: -2.5rem -2.5rem 2.5rem -2.5rem;
+    padding: 2.5rem;
+}
+
+.item {
+    margin-bottom: 2rem;
+}
+
+.itemHeader {
+    display: flex;
+    justify-content: space-between;
+}
+
+.itemPosition {
+    font-size: 1.125rem;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.itemDuration {
+    font-weight: 600;
+    color: var(--primary-color, #2563eb);
+}
+
+.itemSubHeader {
+    font-weight: 500;
+    color: #64748b;
+    margin-bottom: 0.75rem;
+}
+
+.skillBadge {
+    display: inline-block;
+    width: 100%;
+    margin-bottom: 0.5rem;
+}
+
+.ratingBar {
+    height: 6px;
+    background: #e2e8f0;
+    border-radius: 3px;
+    margin-top: 0.25rem;
+    overflow: hidden;
+}
+
+.ratingFill {
+    height: 100%;
+    background: var(--primary-color, #2563eb);
+}

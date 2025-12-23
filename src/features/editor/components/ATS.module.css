@@ -1,0 +1,128 @@
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    padding: 1in;
+    background: white;
+    font-family: 'Arial', 'Helvetica', sans-serif;
+    color: black;
+    line-height: 1.25;
+    position: relative;
+}
+
+.header {
+    text-align: center;
+    margin-bottom: 20px;
+    border-bottom: 1.5pt solid black;
+    padding-bottom: 15px;
+}
+
+.name {
+    font-size: 18pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    margin-bottom: 5px;
+}
+
+.title {
+    font-size: 12pt;
+    font-weight: bold;
+    margin-bottom: 5px;
+}
+
+.contact {
+    font-size: 10pt;
+    display: flex;
+    justify-content: center;
+    gap: 15px;
+}
+
+.separator {
+    font-weight: bold;
+}
+
+.section {
+    margin-top: 20px;
+}
+
+.sectionTitle {
+    font-size: 11pt;
+    font-weight: bold;
+    text-transform: uppercase;
+    border-bottom: 0.5pt solid black;
+    margin-bottom: 10px;
+    padding-bottom: 2px;
+}
+
+.item {
+    margin-bottom: 12px;
+}
+
+.itemHeader {
+    display: flex;
+    justify-content: space-between;
+    font-weight: bold;
+    font-size: 10pt;
+}
+
+.itemSubHeader {
+    font-weight: bold;
+    font-size: 10pt;
+    margin-bottom: 4px;
+}
+
+.itemText,
+.text {
+    font-size: 10pt;
+    text-align: justify;
+}
+
+.skillsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skillBadge {
+    font-size: 10pt;
+}
+
+.skillBadge::after {
+    content: ',';
+}
+
+.skillBadge:last-child::after {
+    content: '';
+}
+
+.toolBadge {
+    font-size: 10pt;
+}
+
+.toolBadge::after {
+    content: ',';
+}
+
+.toolBadge:last-child::after {
+    content: '';
+}
+
+.languageItem {
+    font-size: 10pt;
+}
+
+.referenceItem {
+    margin-bottom: 10px;
+}
+
+.refName {
+    font-size: 10pt;
+    font-weight: bold;
+}
+
+.refContact {
+    font-size: 10pt;
+}
+
+.watermark {
+    display: none;
+}

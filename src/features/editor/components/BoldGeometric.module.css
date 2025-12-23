@@ -1,0 +1,137 @@
+/* Bold Geometric Template - Inspired by Microsoft Word */
+.page {
+    font-family: 'Calibri', 'Arial', sans-serif;
+    background: white;
+    padding: 0;
+    max-width: 850px;
+    margin: 0 auto;
+    position: relative;
+}
+
+.header {
+    background: linear-gradient(135deg, #1a1a1a 0%, #1a1a1a 50%, white 50%, white 100%);
+    padding: 50px 40px;
+    position: relative;
+    min-height: 180px;
+}
+
+.headerContent {
+    position: relative;
+    z-index: 2;
+}
+
+.name {
+    font-size: 42px;
+    font-weight: 700;
+    color: white;
+    margin: 0 0 10px 0;
+    letter-spacing: -1px;
+}
+
+.title {
+    font-size: 20px;
+    color: #f0f0f0;
+    font-weight: 400;
+    margin: 0 0 20px 0;
+}
+
+.contact {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 20px;
+    font-size: 14px;
+    color: #e0e0e0;
+}
+
+.mainContent {
+    padding: 40px;
+}
+
+.sectionTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #1a1a1a;
+    text-transform: uppercase;
+    letter-spacing: 2px;
+    margin: 30px 0 20px 0;
+    padding-left: 15px;
+    border-left: 5px solid #1a1a1a;
+}
+
+.summary {
+    font-size: 15px;
+    line-height: 1.8;
+    color: #444;
+    margin-bottom: 30px;
+}
+
+.experienceItem {
+    margin-bottom: 30px;
+    padding-left: 20px;
+    border-left: 2px solid #e0e0e0;
+}
+
+.jobTitle {
+    font-size: 18px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.company {
+    font-size: 16px;
+    color: #666;
+    font-weight: 600;
+    margin: 3px 0;
+}
+
+.duration {
+    font-size: 14px;
+    color: #999;
+    font-style: italic;
+    margin: 3px 0 12px 0;
+}
+
+.description {
+    font-size: 14px;
+    line-height: 1.7;
+    color: #555;
+}
+
+.educationItem {
+    margin-bottom: 20px;
+    padding-left: 20px;
+    border-left: 2px solid #e0e0e0;
+}
+
+.degree {
+    font-size: 17px;
+    font-weight: 700;
+    color: #1a1a1a;
+    margin: 0;
+}
+
+.school {
+    font-size: 15px;
+    color: #666;
+    font-weight: 600;
+    margin: 3px 0;
+}
+
+.skillsGrid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(150px, 1fr));
+    gap: 10px;
+    margin-top: 15px;
+}
+
+.skill {
+    background: #1a1a1a;
+    color: white;
+    padding: 10px 15px;
+    text-align: center;
+    font-size: 14px;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 0.5px;
+}

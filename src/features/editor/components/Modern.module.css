@@ -1,0 +1,173 @@
+.page {
+    width: 210mm;
+    min-height: 297mm;
+    background: white;
+    display: flex;
+    font-family: 'Outfit', 'Inter', sans-serif;
+    color: #1e293b;
+    position: relative;
+    overflow: hidden;
+}
+
+/* Vivid Sidebar Accent */
+.sidebar {
+    width: 10px;
+    background: #3b82f6;
+    /* Vivid Blue */
+    flex-shrink: 0;
+}
+
+.main {
+    flex: 1;
+    padding: 1cm 1.5cm;
+    display: flex;
+    flex-direction: column;
+}
+
+/* Header Section */
+.header {
+    margin-bottom: 40px;
+    border-bottom: 2px solid #f1f5f9;
+    padding-bottom: 20px;
+}
+
+.name {
+    font-size: 32pt;
+    font-weight: 800;
+    color: #0f172a;
+    line-height: 1;
+    margin-bottom: 10px;
+    letter-spacing: -1px;
+}
+
+.title {
+    font-size: 14pt;
+    color: #3b82f6;
+    font-weight: 600;
+    text-transform: uppercase;
+    letter-spacing: 1px;
+}
+
+.contact {
+    display: flex;
+    gap: 15px;
+    margin-top: 15px;
+    font-size: 9pt;
+    color: #64748b;
+}
+
+.separator {
+    color: #cbd5e1;
+}
+
+/* Generic Section Styles */
+.section {
+    margin-bottom: 30px;
+}
+
+.sectionTitle {
+    font-size: 11pt;
+    font-weight: 700;
+    text-transform: uppercase;
+    color: #3b82f6;
+    margin-bottom: 15px;
+    letter-spacing: 2px;
+}
+
+.item {
+    margin-bottom: 20px;
+}
+
+.itemHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: baseline;
+    margin-bottom: 4px;
+}
+
+.itemPosition,
+.itemDegree {
+    font-weight: 700;
+    font-size: 11pt;
+    color: #1e293b;
+}
+
+.itemDuration {
+    font-size: 9pt;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.itemSubHeader {
+    font-size: 10pt;
+    color: #3b82f6;
+    font-weight: 600;
+    margin-bottom: 8px;
+}
+
+.itemText,
+.text {
+    font-size: 10pt;
+    line-height: 1.6;
+    color: #334155;
+}
+
+/* Skills Grid */
+.skillsGrid {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 8px;
+}
+
+.skillBadge {
+    background: #eff6ff;
+    color: #2563eb;
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 8.5pt;
+    font-weight: 600;
+}
+
+.toolBadge {
+    padding: 4px 12px;
+    border-radius: 9999px;
+    font-size: 8.5pt;
+    font-weight: 600;
+    color: #64748b;
+    border: 1px solid #e2e8f0;
+}
+
+.languageItem {
+    font-size: 10pt;
+    margin-bottom: 4px;
+}
+
+.referenceItem {
+    padding: 10px;
+    background: #f8fafc;
+    border-radius: 8px;
+}
+
+.refName {
+    font-size: 10pt;
+    font-weight: 700;
+    color: #0f172a;
+}
+
+.refContact {
+    font-size: 9pt;
+    color: #64748b;
+}
+
+.watermark {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%) rotate(-45deg);
+    font-size: 80pt;
+    color: rgba(0, 0, 0, 0.03);
+    pointer-events: none;
+    white-space: nowrap;
+    font-weight: 950;
+    text-transform: uppercase;
+}

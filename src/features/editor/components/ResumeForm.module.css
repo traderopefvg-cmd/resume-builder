@@ -1,0 +1,275 @@
+.formContainer {
+    max-width: 800px;
+    margin: 0 auto;
+    padding: 40px;
+    background: white;
+    min-height: calc(100vh - 120px);
+}
+
+.stepHeader {
+    margin-bottom: 40px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.scoreContainer {
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.scoreCircle {
+    width: 44px;
+    height: 44px;
+    border-radius: 50%;
+    background: #f1f5f9;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    position: relative;
+    border: 3px solid #fecaca;
+    /* Light red border for low score */
+}
+
+.scoreValue {
+    font-size: 14px;
+    font-weight: 700;
+    color: #ef4444;
+}
+
+.scoreLabel {
+    font-size: 14px;
+    color: #64748b;
+    font-weight: 500;
+}
+
+.addPrompt {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #10b981;
+    font-size: 14px;
+    font-weight: 600;
+}
+
+.section {
+    margin-bottom: 48px;
+}
+
+.sectionTitle {
+    font-size: 24px;
+    font-weight: 700;
+    color: #0f172a;
+    margin-bottom: 8px;
+    display: flex;
+    align-items: center;
+    gap: 12px;
+}
+
+.sectionDesc {
+    font-size: 14px;
+    color: #64748b;
+    margin-bottom: 24px;
+    line-height: 1.5;
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+}
+
+.inputGroup {
+    display: flex;
+    flex-direction: column;
+    gap: 8px;
+}
+
+.label {
+    font-size: 13px;
+    font-weight: 500;
+    color: #64748b;
+}
+
+.input {
+    padding: 12px 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 15px;
+    transition: all 0.2s;
+    outline: none;
+}
+
+.input:focus {
+    border-color: #3b82f6;
+    background: white;
+    box-shadow: 0 0 0 3px rgba(59, 130, 246, 0.1);
+}
+
+.textarea {
+    width: 100%;
+    padding: 16px;
+    border: 1px solid #e2e8f0;
+    border-radius: 8px;
+    background: #f8fafc;
+    font-size: 15px;
+    min-height: 150px;
+    resize: vertical;
+    outline: none;
+}
+
+.textarea:focus {
+    border-color: #3b82f6;
+    background: white;
+}
+
+.expandLink {
+    display: flex;
+    align-items: center;
+    gap: 4px;
+    color: #3b82f6;
+    font-size: 15px;
+    font-weight: 600;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 16px;
+    padding: 0;
+}
+
+/* Employment List */
+.entryList {
+    display: flex;
+    flex-direction: column;
+    gap: 16px;
+}
+
+.entryCard {
+    border: 1px solid #e2e8f0;
+    border-radius: 12px;
+    padding: 20px;
+    cursor: pointer;
+    transition: all 0.2s;
+    background: white;
+    position: relative;
+}
+
+.entryCard:hover {
+    border-color: #3b82f6;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+}
+
+.entryHeader {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.entryTitle {
+    font-weight: 700;
+    color: #0f172a;
+    font-size: 16px;
+}
+
+.entrySub {
+    font-size: 14px;
+    color: #64748b;
+    margin-top: 4px;
+}
+
+.addBtn {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #3b82f6;
+    font-weight: 600;
+    background: none;
+    border: none;
+    cursor: pointer;
+    margin-top: 24px;
+    font-size: 15px;
+}
+
+/* Footer Navigation */
+.footer {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    margin-top: 60px;
+    padding-top: 40px;
+    border-top: 1px solid #f1f5f9;
+}
+
+.nextBtn {
+    background: #3b82f6;
+    color: white;
+    padding: 14px 28px;
+    border-radius: 8px;
+    font-weight: 700;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.nextBtn:hover {
+    background: #2563eb;
+    transform: translateY(-2px);
+}
+
+.backBtn {
+    color: #64748b;
+    font-weight: 600;
+    background: white;
+    border: 1px solid #e2e8f0;
+    padding: 14px 28px;
+    border-radius: 8px;
+    cursor: pointer;
+    transition: all 0.2s;
+}
+
+.backBtn:hover {
+    border-color: #cbd5e1;
+    background: #f8fafc;
+}
+
+.progressDots {
+    display: flex;
+    gap: 8px;
+}
+
+.dot {
+    width: 6px;
+    height: 6px;
+    border-radius: 50%;
+    background: #e2e8f0;
+}
+
+.activeDot {
+    background: #3b82f6;
+    width: 12px;
+    border-radius: 10px;
+}
+
+.aiButton {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    color: #3b82f6;
+    font-weight: 600;
+    background: #eff6ff;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 6px;
+    cursor: pointer;
+    margin-top: 12px;
+    font-size: 14px;
+}
+
+@media (max-width: 640px) {
+    .grid {
+        grid-template-columns: 1fr;
+    }
+}

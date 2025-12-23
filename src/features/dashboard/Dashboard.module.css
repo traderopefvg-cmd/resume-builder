@@ -1,0 +1,97 @@
+.page {
+    min-height: 100vh;
+    background-color: var(--color-background);
+    padding-bottom: 40px;
+}
+
+.header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    margin-bottom: 32px;
+}
+
+.title {
+    font-size: var(--text-2xl);
+    color: var(--color-primary);
+}
+
+.grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fill, minmax(280px, 1fr));
+    gap: 24px;
+}
+
+.resumeCard {
+    transition: transform 0.2s, box-shadow 0.2s;
+    padding: 0 !important;
+    /* Override Card padding for specific layout */
+}
+
+.resumeCard:hover {
+    transform: translateY(-4px);
+    box-shadow: var(--shadow-lg);
+}
+
+.previewPlaceholder {
+    height: 200px;
+    background-color: #e2e8f0;
+    border-bottom: 1px solid var(--color-border);
+}
+
+.cardContent {
+    padding: 16px;
+}
+
+.resumeTitle {
+    font-size: var(--text-base);
+    font-weight: 600;
+    margin-bottom: 8px;
+    color: var(--color-text-main);
+}
+
+.meta {
+    display: flex;
+    justify-content: space-between;
+    font-size: var(--text-xs);
+    color: var(--color-text-muted);
+    margin-bottom: 16px;
+}
+
+.status {
+    background-color: #f1f5f9;
+    padding: 2px 6px;
+    border-radius: 4px;
+}
+
+.actions {
+    display: flex;
+    gap: 8px;
+}
+
+.newCard {
+    border: 2px dashed var(--color-border);
+    border-radius: var(--radius-lg);
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    height: 100%;
+    min-height: 340px;
+    /* Match approx height of resume card */
+    cursor: pointer;
+    background: transparent;
+    color: var(--color-text-muted);
+    transition: all 0.2s;
+}
+
+.newCard:hover {
+    border-color: var(--color-primary);
+    color: var(--color-primary);
+    background: rgba(15, 23, 42, 0.02);
+}
+
+.plusIcon {
+    font-size: 2rem;
+    margin-bottom: 8px;
+}
